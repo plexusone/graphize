@@ -3,7 +3,7 @@ module github.com/plexusone/graphize
 go 1.26.0
 
 require (
-	github.com/blevesearch/bleve/v2 v2.6.3
+	github.com/blevesearch/bleve/v2 v2.6.4
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/grokify/cytoscape-go v0.1.1
 	github.com/grokify/mogo v0.75.0
