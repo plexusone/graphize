@@ -6,7 +6,7 @@ require (
 	github.com/blevesearch/bleve/v2 v2.6.4
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/grokify/cytoscape-go v0.1.1
-	github.com/grokify/mogo v0.75.0
+	github.com/grokify/mogo v0.76.1
 	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/plexusone/graphfs v0.2.0
 	github.com/plexusone/system-spec v0.1.0
@@ -50,7 +50,7 @@ require (
 	github.com/mschoch/smat v0.2.0 // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
 	github.com/segmentio/encoding v0.5.4 // indirect
-	github.com/spf13/pflag v1.0.10 // indirect
+	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	go.etcd.io/bbolt v1.5.0 // indirect
 	golang.org/x/mod v0.43.0 // indirect
